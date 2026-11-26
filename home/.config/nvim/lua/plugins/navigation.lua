@@ -16,6 +16,7 @@ return {
     keys = {
       { '<leader>f', function() Snacks.picker.files() end, desc = 'Find Files' },
       { '<leader>s', function() Snacks.picker.grep() end,  desc = 'Search Text' },
+      { '<leader>/', function() Snacks.picker.lines() end, desc = 'Search Lines' },
       { '<leader>b', function() Snacks.picker.buffers() end, desc = 'Buffers' },
       { 'gd', function() Snacks.picker.lsp_definitions() end, desc = 'Goto Definition' },
       { 'gr', function() Snacks.picker.lsp_references() end, desc = 'Find References' },
