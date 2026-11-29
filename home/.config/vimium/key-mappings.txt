@@ -1,0 +1,11 @@
+unmapAll
+
+map j scrollDown
+map k scrollUp
+map d scrollPageDown
+map u scrollPageUp
+map gg scrollToTop
+map G scrollToBottom
+map f LinkHints.activateMode
+map F LinkHints.activateModeToOpenInNewTab
+map gi focusInput
