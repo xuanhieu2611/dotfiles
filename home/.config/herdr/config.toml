@@ -3,7 +3,12 @@ onboarding = false
 delivery = "herdr"
 
 [ui]
+sidebar_collapsed_mode = "hidden"
 show_agent_labels_on_pane_borders = false
+pane_borders = "always"
+pane_outer_borders = true
+pane_gaps = true
+pane_scrollbars = false
 agent_panel_sort = "spaces"
 status_indicators = "symbols"
 copy_on_select = false
@@ -16,5 +21,9 @@ name = "catppuccin"
 auto_switch = false
 
 [keys]
+navigate_workspace_down = "j"
+navigate_workspace_up = "k"
+navigate_pane_down = ""
+navigate_pane_up = ""
 previous_agent = "prefix+u"
 next_agent = "prefix+m"
