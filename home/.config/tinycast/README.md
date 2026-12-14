@@ -26,6 +26,8 @@ Maximize fills the usable screen without entering macOS fullscreen or creating a
 
 The **hieu custom** preset in `windowManagement.customSizes` centers the active window at **80% width and 95% height** of the usable screen. This is a custom window size, not a multi-app layout. Run it by searching for `hieu custom` in the launcher; no global shortcut is assigned.
 
+File search covers your home folder but skips `~/hieu/code` and everything under it. This only affects Tinycast. To exclude the same folder from Spotlight, add it in System Settings → Spotlight → Search Privacy on each Mac.
+
 This is not a factory reset. Unspecified feature settings retain their local values, including an existing file-search setup. Shortcut maps manage the bindings within their section; removing an entry can clear that binding. Clipboard history, permissions, indexes, and other application data stay outside the repository.
 
 ## App launch-or-focus

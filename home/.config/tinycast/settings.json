@@ -104,7 +104,9 @@
     "scopes": [
       "~"
     ],
-    "ignorePatterns": [],
+    "ignorePatterns": [
+      "~/hieu/code"
+    ],
     "removedDefaultPatterns": [],
     "showInLauncher": false,
     "commands": {
