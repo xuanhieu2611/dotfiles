@@ -14,7 +14,9 @@ config.initial_rows = 35
 config.window_background_opacity = 1.0
 config.macos_window_background_blur = 50
 config.hide_tab_bar_if_only_one_tab = true
-config.window_decorations = "RESIZE"
+-- Disable the macOS drop shadow to avoid Mission Control lag on opaque windows
+-- in stable WezTerm (wezterm#5524, wezterm#2669).
+config.window_decorations = "RESIZE|MACOS_FORCE_DISABLE_SHADOW"
 
 -- Dim unfocused windows so the focused one is obvious at a glance.
 local UNFOCUSED_FOREGROUND_TEXT_HSB = { hue = 1.0, saturation = 0.25, brightness = 0.45 }
